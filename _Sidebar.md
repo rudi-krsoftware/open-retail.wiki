@@ -1,0 +1,97 @@
+Panduan OpenRetail
+==================
+
+* [[Home]]
+* [Tanya Jawab](Tanya-Jawab)
+* [Cara Berkontribusi](Cara-Berkontribusi)
+* [Kontak](Kontak)
+
+### [Development Environment](Development-Environment)
+* [Kebutuhan Sistem](Kebutuhan-Sistem-Untuk-Development)
+* Instalasi Visual Studio .NET Community
+* Instalasi Git
+* Instalasi Git Client
+* Instalasi Database Management Tools
+* Instalasi Database Development
+* Source Code OpenRetail
+* Struktur Project OpenRetail
+
+### [Panduan Instalasi OpenRetail](Panduan-Instalasi-OpenRetail)
+* [Kebutuhan Sistem](Kebutuhan-Sistem-Untuk-Menjalankan-OpenRetail)
+* [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
+* [Instalasi OpenRetail Server](Instalasi-OpenRetail-Server)
+* [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)
+* [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
+
+### Panduan Penggunaan OpenRetail Cashier
+* Penjelasan Singkat
+* Screenshot
+* Menjalankan OpenRetail Cashier
+
+### Panduan Penggunaan OpenRetail Server
+* Penjelasan Singkat
+* Screenshot
+* Menjalankan OpenRetail
+* Persiapan Data Awal
+    * Impor Data Golongan/Kategori Produk
+    * Impor Data Produk
+    * Impor Data Supplier
+    * Impor Data Customer
+    * Impor Data Dropshipper
+* Input Data Referensi (Master Data)
+    * Kartu
+    * Golongan
+    * Produk
+    * Penyesuaian Stok
+    * Supplier
+    * Customer
+    * Dropshipper
+    * Jabatan
+    * Karyawan
+    * Jenis Pengeluaran
+* Input Data Transaksi
+    * Pembelian Produk
+    * Pembayaran Hutang Pembelian Produk
+    * Retur Pembelian Produk
+    * Penjualan Produk
+    * Pembayaran Piutang Penjualan Produk
+    * Retur Penjualan Produk
+* Input Data Pengeluaran
+    * Pengeluaran Biaya
+    * Kasbon
+    * Penggajian Karyawan
+* Laporan
+    * Pembelian
+        * Pembelian Produk
+        * Hutang Pembelian Produk
+        * Pembayaran Hutang Pembelian Produk
+        * Kartu Hutang Pembelian Produk
+        * Retur Pembelian Produk
+    * Penjualan
+        * Penjualan Produk
+        * Penjualan Per Produk
+        * Penjualan Per Kasir
+        * Penjualan Produk Favorit
+        * Customer Produk
+        * Piutang Penjualan Produk
+        * Pembayaran Piutang Penjualan Produk
+        * Kartu Piutang Penjualan Produk
+        * Retur Penjualan Produk
+    * Stok Produk
+    * Penyesuaian Stok
+    * Pengeluaran Biaya
+    * Kasbon
+    * Penggajian Karyawan
+    * Pemasukan dan Pengeluaran
+* Pengaturan
+    * Profil Perusahaan
+    * Pengaturan Umum
+    * Hak Akses Aplikasi
+    * Manajemen Operator
+* Online Update
+    * Online Update
+    * Manual Update
+
+### Database
+* Backup dan Restore
+* Backup Online

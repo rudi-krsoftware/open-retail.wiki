@@ -1,0 +1,1 @@
+Untuk keperluan development, kebutuhan sistemnya bisa Anda cek di link [Visual Studio 2013 System Requirements](https://www.visualstudio.com/en-us/productinfo/vs2013-sysrequirements-vs)

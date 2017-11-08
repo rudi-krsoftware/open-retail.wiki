@@ -26,12 +26,12 @@ Panduan OpenRetail
 ### Panduan Penggunaan OpenRetail Cashier
 * Penjelasan Singkat
 * Screenshot
-* Menjalankan OpenRetail Cashier
+* [Menjalankan OpenRetail Cashier](Menjalankan-OpenRetail-Cashier)
 
 ### Panduan Penggunaan OpenRetail Server
 * Penjelasan Singkat
 * Screenshot
-* Menjalankan OpenRetail
+* [Menjalankan OpenRetail Server](Menjalankan-OpenRetail-Server)
 * Persiapan Data Awal
     * Impor Data Golongan/Kategori Produk
     * Impor Data Produk

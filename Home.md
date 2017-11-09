@@ -53,7 +53,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 ## Screenshot
 
 * OpenRetail Cashier
-* OpenRetail Server
+* [OpenRetail Server](Screenshot-OpenRetail-Server)
 
 ## Persiapan Data Awal
 

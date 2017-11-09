@@ -28,7 +28,7 @@ Panduan OpenRetail
 * [Menjalankan OpenRetail Cashier](Menjalankan-OpenRetail-Cashier)
 
 ### Panduan Penggunaan OpenRetail Server
-* Screenshot
+* [Screenshot](Screenshot-OpenRetail-Server)
     * [Login dan Form Utama](Screenshot-Login-dan-Form-Utama)
     * [Data Referensi (Master Data)](Screenshot-Data-Referensi)
 	* Data Transaksi

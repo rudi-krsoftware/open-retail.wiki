@@ -24,12 +24,10 @@ Panduan OpenRetail
 * [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
 
 ### Panduan Penggunaan OpenRetail Cashier
-* Penjelasan Singkat
 * Screenshot
 * [Menjalankan OpenRetail Cashier](Menjalankan-OpenRetail-Cashier)
 
 ### Panduan Penggunaan OpenRetail Server
-* Penjelasan Singkat
 * Screenshot
 * [Menjalankan OpenRetail Server](Menjalankan-OpenRetail-Server)
 * Persiapan Data Awal

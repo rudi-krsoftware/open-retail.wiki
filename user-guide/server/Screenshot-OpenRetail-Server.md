@@ -2,7 +2,7 @@
 
 ## [Data Referensi (Master Data)](Screenshot-Data-Referensi)
 
-## Data Transaksi
+## [Data Transaksi](Screenshot-Data-Transaksi)
 
 ## Data Pengeluaran
 

@@ -36,6 +36,6 @@
 
    [[images/screenshot-form-data-manajemen-operator-01.png]]
 
-1. Form Entry Data Penggajian Karyawan
+1. Form Entry Data Manajemen Operator
 
    [[images/screenshot-form-data-manajemen-operator-02.png]]

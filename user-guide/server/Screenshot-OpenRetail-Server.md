@@ -8,4 +8,4 @@
 
 ## Laporan
 
-## Pengaturan
+## [Pengaturan](Screenshot-Pengaturan)

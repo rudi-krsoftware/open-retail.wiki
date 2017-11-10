@@ -34,7 +34,7 @@ Panduan OpenRetail
 	* [Data Transaksi](Screenshot-Data-Transaksi)
 	* [Data Pengeluaran](Screenshot-Data-Pengeluaran)
 	* Laporan
-	* Pengaturan
+	* [Pengaturan](Screenshot-Pengaturan)
 * [Menjalankan OpenRetail Server](Menjalankan-OpenRetail-Server)
 * Persiapan Data Awal
     * Impor Data Golongan/Kategori Produk

@@ -4,7 +4,7 @@
 
 ## [Data Transaksi](Screenshot-Data-Transaksi)
 
-## Data Pengeluaran
+## [Data Pengeluaran](Screenshot-Data-Pengeluaran)
 
 ## Laporan
 

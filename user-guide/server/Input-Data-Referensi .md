@@ -1,0 +1,25 @@
+Sebelum Anda bisa melakukan proses transaksi (pembelian atau penjualan), Anda terlebih dahulu harus menginputkan data-data referensi (master data).
+
+Berikut adalah data-data referensi (master data) yang harus Anda inputkan:
+
+## [Data Kartu](Input-Data-Kartu)
+
+Data kartu digunakan untuk menginputkan data kartu yang diperlukan OpenRetail Cashier pada saat melakukan pembayaran setelah transaksi penjualan selesai.
+
+## Data Golongan
+
+## Data Produk
+
+## Data Penyesuaian Stok
+
+## Data Supplier
+
+## Data Customer
+
+## Data Dropshipper
+
+## Data Jabatan
+
+## Data Karyawan
+
+## Data Jenis Pengeluaran

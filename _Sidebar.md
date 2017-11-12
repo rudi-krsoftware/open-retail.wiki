@@ -24,7 +24,10 @@ Panduan OpenRetail
 * [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
 
 ### Panduan Penggunaan OpenRetail Cashier
-* Screenshot
+* [Screenshot](Screenshot-OpenRetail-Cashier)
+    * [Login dan Form Utama](Screenshot-Login-dan-Form-Utama-OpenRetail-Cashier)
+    * [Data Transaksi](Screenshot-Data-Transaksi-OpenRetail-Cashier)
+	* [Laporan](Screenshot-Data-Laporan-OpenRetail-Cashier)
 * [Menjalankan OpenRetail Cashier](Menjalankan-OpenRetail-Cashier)
 
 ### Panduan Penggunaan OpenRetail Server

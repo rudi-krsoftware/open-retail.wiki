@@ -32,12 +32,12 @@ Panduan OpenRetail
 
 ### Panduan Penggunaan OpenRetail Server
 * [Screenshot](Screenshot-OpenRetail-Server)
-    * [Login dan Form Utama](Screenshot-Login-dan-Form-Utama)
-    * [Data Referensi (Master Data)](Screenshot-Data-Referensi)
-	* [Data Transaksi](Screenshot-Data-Transaksi)
-	* [Data Pengeluaran](Screenshot-Data-Pengeluaran)
+    * [Login dan Form Utama](Screenshot-Login-dan-Form-Utama-OpenRetail-Server)
+    * [Data Referensi (Master Data)](Screenshot-Data-Referensi-OpenRetail-Server)
+	* [Data Transaksi](Screenshot-Data-Transaksi-OpenRetail-Server)
+	* [Data Pengeluaran](Screenshot-Data-Pengeluaran-OpenRetail-Server)
 	* Laporan
-	* [Pengaturan](Screenshot-Pengaturan)
+	* [Pengaturan](Screenshot-Pengaturan-OpenRetail-Server)
 * [Menjalankan OpenRetail Server](Menjalankan-OpenRetail-Server)
 * Persiapan Data Awal
     * Impor Data Golongan/Kategori Produk

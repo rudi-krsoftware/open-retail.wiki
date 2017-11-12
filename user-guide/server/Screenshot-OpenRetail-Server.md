@@ -1,11 +1,11 @@
-## [Login dan Form Utama](Screenshot-Login-dan-Form-Utama)
+## [Login dan Form Utama](Screenshot-Login-dan-Form-Utama-OpenRetail-Server)
 
-## [Data Referensi (Master Data)](Screenshot-Data-Referensi)
+## [Data Referensi (Master Data)](Screenshot-Data-Referensi-OpenRetail-Server)
 
-## [Data Transaksi](Screenshot-Data-Transaksi)
+## [Data Transaksi](Screenshot-Data-Transaksi-OpenRetail-Server)
 
-## [Data Pengeluaran](Screenshot-Data-Pengeluaran)
+## [Data Pengeluaran](Screenshot-Data-Pengeluaran-OpenRetail-Server)
 
 ## Laporan
 
-## [Pengaturan](Screenshot-Pengaturan)
+## [Pengaturan](Screenshot-Pengaturan-OpenRetail-Server)

@@ -55,7 +55,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * [OpenRetail Cashier](Screenshot-OpenRetail-Cashier)
 * [OpenRetail Server](Screenshot-OpenRetail-Server)
 
-## Persiapan Data Awal
+## [Persiapan Data Awal](Persiapan-Data-Awal)
 
 * [Impor Data Golongan/Kategori Produk](Input-Data-Golongan#impor-data-golongankategori-produk)
 * Impor Data Produk

@@ -6,7 +6,9 @@ Berikut adalah data-data referensi (master data) yang harus Anda inputkan:
 
 Data kartu digunakan untuk menginputkan data kartu yang diperlukan OpenRetail Cashier pada saat melakukan pembayaran setelah transaksi penjualan selesai.
 
-## Data Golongan
+## [Data Golongan](Input-Data-Golongan)
+
+Data golongan digunakan untuk menginputkan data golongan/kategori produk.
 
 ## Data Produk
 

@@ -45,9 +45,9 @@ Panduan OpenRetail
     * Impor Data Supplier
     * Impor Data Customer
     * Impor Data Dropshipper
-* [Input Data Referensi (Master Data)](Input-Data-Referensi )
+* [Input Data Referensi (Master Data)](Input-Data-Referensi)
     * [Kartu](Input-Data-Kartu)
-    * Golongan
+    * [Golongan](Input-Data-Golongan)
     * Produk
     * Penyesuaian Stok
     * Supplier

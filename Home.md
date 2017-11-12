@@ -12,7 +12,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 
 [OpenRetail](https://github.com/rudi-krsoftware/open-retail) mempunyai segudang fitur untuk mempermudah transaksi usaha retail dan grosir Anda. Berikut adalah daftar lengkapnya:
 
-* **Referensi/Master Data** (Kartu, Golongan, Produk, Penyesuaian Stok, Supplier, Customer, Dropshipper, Jabatan, Karyawan, Jenis Pengeluaran)
+* **[Referensi/Master Data](Input-Data-Referensi)** (Kartu, Golongan, Produk, Penyesuaian Stok, Supplier, Customer, Dropshipper, Jabatan, Karyawan, Jenis Pengeluaran)
 * **Transaksi** (Pembelian Produk, Pembayaran Hutang Pembelian Produk, Retur Pembelian Produk, Penjualan Produk, Pembayaran Piutang Penjualan Produk, Retur Penjualan Produk)
 * **Pengeluaran Biaya** (Pengeluaran Biaya, Kasbon, Penggajian Karyawan)
 * **Laporan** (Pembelian Produk, Hutang Pembelian Produk, Pembayaran Hutang Pembelian Produk, Kartu Hutang Pembelian Produk, Retur Pembelian Produk, Pembelian, Penjualan Produk, Penjualan Per Produk, Penjualan Per Kasir, Penjualan Produk Favorit, Customer Produk, Piutang Penjualan Produk, Pembayaran Piutang Penjualan Produk, Kartu Piutang Penjualan Produk, Retur Penjualan Produk, Penjualan, Stok Produk, Penyesuaian Stok, Pengeluaran Biaya, Kasbon, Penggajian Karyawan, Pemasukan dan Pengeluaran)

@@ -40,7 +40,7 @@ Panduan OpenRetail
 	* [Pengaturan](Screenshot-Pengaturan-OpenRetail-Server)
 * [Menjalankan OpenRetail Server](Menjalankan-OpenRetail-Server)
 * Persiapan Data Awal
-    * Impor Data Golongan/Kategori Produk
+    * [Impor Data Golongan/Kategori Produk](Input-Data-Golongan#impor-data-golongankategori-produk)
     * Impor Data Produk
     * Impor Data Supplier
     * Impor Data Customer

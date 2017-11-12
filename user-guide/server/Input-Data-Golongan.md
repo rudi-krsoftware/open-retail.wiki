@@ -34,7 +34,7 @@ Form ini digunakan untuk menginputkan data golongan/kategori produk.
 
 ## Impor Data Golongan/Kategori Produk
 
-Jika Anda sudah mempunyai data golongan dalam format excel, maka Anda dapat mengimpor langsung data tersebut dengan beberapa ketentuan yang harus dilakukan yaitu:
+Jika Anda sudah mempunyai data golongan dalam format excel, maka Anda dapat mengimpor langsung data tersebut dengan beberapa ketentuan seperti berikut:
 
 1. Susunan kolom pada Excel harus sama dengan susunan kolom yang ada pada program.
 
@@ -42,7 +42,7 @@ Jika Anda sudah mempunyai data golongan dalam format excel, maka Anda dapat meng
 
 1. Kolom-kolom pada Excel tidak boleh di merge/hide
 
-1. Disarankan menggunakan format file Excel yang sudah ada, jadi datanya tinggal Anda copy paste dari sumber (file Excel) yang lain.
+1. Disarankan menggunakan format file Excel yang sudah tersedia, jadi datanya tinggal Anda copy paste dari sumber (file Excel) yang lain.
 
 Berikut adalah langkah-langkah untuk impor data:
 
@@ -74,7 +74,7 @@ Berikut adalah langkah-langkah untuk impor data:
    
    Setelah itu tutup format file Excel data golongan (data_golongan.xlsx)
    
-1. Kembali ke form impor data golongan, kemudian klik tombol Lokasi dan Nama File Excel.
+1. Kembali ke form impor data golongan, kemudian klik tombol *Lokasi dan Nama File Excel*.
    
    [[images/input-data-golongan-09.png]]
    

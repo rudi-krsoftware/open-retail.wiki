@@ -14,9 +14,13 @@ Data golongan digunakan untuk menginputkan data golongan/kategori produk.
 
 ## Data Penyesuaian Stok
 
-## Data Supplier
+## [Data Supplier](Input-Data-Supplier)
+
+Data supplier digunakan untuk menginputkan data supplier yang diperlukan pada saat melakukan transaksi pembelian.
 
 ## [Data Customer](Input-Data-Customer)
+
+Data customer digunakan untuk menginputkan data customer yang diperlukan pada saat melakukan transaksi penjualan.
 
 ## Data Dropshipper
 

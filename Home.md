@@ -40,10 +40,10 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)
 * [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
 
-### Update
+### [Update](Update)
 
-* Online Update
-* Manual Update
+* [Online Update](Update#online-update)
+* [Manual Update](Update#manual-update)
 
 ## Backup dan Restore
 

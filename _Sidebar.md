@@ -95,9 +95,9 @@ Panduan OpenRetail
     * Pengaturan Umum
     * Hak Akses Aplikasi
     * Manajemen Operator
-* Online Update
-    * Online Update
-    * Manual Update
+* [Update](Update)
+    * [Online Update](Update#online-update)
+    * [Manual Update](Update#manual-update)
 
 ### Database
 * Backup dan Restore

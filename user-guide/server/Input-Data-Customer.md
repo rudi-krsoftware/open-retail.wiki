@@ -32,6 +32,13 @@ Form ini digunakan untuk menginputkan data customer yang diperlukan pada saat me
 
 1. Kemudian klik tombol Hapus (F10)   
 
+## Pencarian Data Customer
+
+Untuk melakukan pencarian data Customer, ketik nama Customer di kotak pencarian kemudian tekan Enter atau tombol Pencarian [[images/tombol-pencarian.png]]. 
+Nama Customer yang diketik tidak harus lengkap.
+
+[[images/input-data-customer-12.png]]
+
 ## Impor Data Customer
 
 Jika Anda sudah mempunyai data Customer dalam format excel, maka Anda dapat mengimpor langsung data tersebut dengan beberapa ketentuan seperti berikut:

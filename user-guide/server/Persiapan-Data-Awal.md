@@ -8,6 +8,6 @@ Berikut adalah data-data referensi (master data) yang tersedia fasilitas impor d
 
 ## Impor Data Supplier
 
-## Impor Data Customer
+## [Impor Data Customer](Input-Data-Customer#impor-data-customer)
 
 ## Impor Data Dropshipper

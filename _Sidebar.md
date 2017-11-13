@@ -43,7 +43,7 @@ Panduan OpenRetail
     * [Impor Data Golongan/Kategori Produk](Input-Data-Golongan#impor-data-golongankategori-produk)
     * Impor Data Produk
     * Impor Data Supplier
-    * Impor Data Customer
+    * [Impor Data Customer](Input-Data-Customer#impor-data-customer)
     * Impor Data Dropshipper
 * [Input Data Referensi (Master Data)](Input-Data-Referensi)
     * [Kartu](Input-Data-Kartu)

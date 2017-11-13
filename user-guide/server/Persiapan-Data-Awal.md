@@ -6,7 +6,7 @@ Berikut adalah data-data referensi (master data) yang tersedia fasilitas impor d
 
 ## Impor Data Produk
 
-## Impor Data Supplier
+## [Impor Data Supplier](Input-Data-Supplier#impor-data-supplier)
 
 ## [Impor Data Customer](Input-Data-Customer#impor-data-customer)
 

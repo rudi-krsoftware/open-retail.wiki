@@ -16,7 +16,7 @@ Data golongan digunakan untuk menginputkan data golongan/kategori produk.
 
 ## Data Supplier
 
-## Data Customer
+## [Data Customer](Input-Data-Customer)
 
 ## Data Dropshipper
 

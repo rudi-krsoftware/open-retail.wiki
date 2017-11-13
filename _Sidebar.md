@@ -51,7 +51,7 @@ Panduan OpenRetail
     * Produk
     * Penyesuaian Stok
     * Supplier
-    * Customer
+    * [Customer](Input-Data-Customer)
     * Dropshipper
     * Jabatan
     * Karyawan

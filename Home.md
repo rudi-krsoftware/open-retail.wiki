@@ -32,7 +32,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * Source Code OpenRetail
 * Struktur Project OpenRetail
 
-### Instalasi OpenRetail
+### [Instalasi OpenRetail](Panduan-Instalasi-OpenRetail)
 
 * [Kebutuhan Sistem](Kebutuhan-Sistem-Untuk-Menjalankan-OpenRetail)
 * [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
@@ -66,6 +66,11 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 ## Panduan Penggunaan
 
 Untuk panduan lengkap penggunaan [OpenRetail](https://github.com/rudi-krsoftware/open-retail) bisa anda cek di https://github.com/rudi-krsoftware/open-retail/wiki
+
+## Diskusi
+
+* [Melaporkan bug atau error](Tanya-Jawab#melaporkan-bug-atau-error)
+* [Permintaan fitur baru](Tanya-Jawab#permintaan-fitur-baru)
 
 ## Dukung Pengembangan Project OpenRetail
 

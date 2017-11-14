@@ -67,7 +67,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 
 Untuk panduan lengkap penggunaan [OpenRetail](https://github.com/rudi-krsoftware/open-retail) bisa anda cek di https://github.com/rudi-krsoftware/open-retail/wiki
 
-## Diskusi
+## Forum atau Diskusi
 
 * [Melaporkan bug atau error](Tanya-Jawab#melaporkan-bug-atau-error)
 * [Permintaan fitur baru](Tanya-Jawab#permintaan-fitur-baru)

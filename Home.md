@@ -58,7 +58,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 ## [Persiapan Data Awal](Persiapan-Data-Awal)
 
 * [Impor Data Golongan/Kategori Produk](Input-Data-Golongan#impor-data-golongankategori-produk)
-* Impor Data Produk
+* [Impor Data Produk](Input-Data-Produk#impor-data-produk)
 * [Impor Data Supplier](Input-Data-Supplier#impor-data-supplier)
 * [Impor Data Customer](Input-Data-Customer#impor-data-customer)
 * Impor Data Dropshipper

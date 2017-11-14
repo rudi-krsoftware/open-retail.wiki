@@ -41,14 +41,14 @@ Panduan OpenRetail
 * [Menjalankan OpenRetail Server](Menjalankan-OpenRetail-Server)
 * [Persiapan Data Awal](Persiapan-Data-Awal)
     * [Impor Data Golongan/Kategori Produk](Input-Data-Golongan#impor-data-golongankategori-produk)
-    * Impor Data Produk
+    * [Impor Data Produk](Input-Data-Produk#impor-data-produk)
     * [Impor Data Supplier](Input-Data-Supplier#impor-data-supplier)
     * [Impor Data Customer](Input-Data-Customer#impor-data-customer)
     * Impor Data Dropshipper
 * [Input Data Referensi (Master Data)](Input-Data-Referensi)
     * [Kartu](Input-Data-Kartu)
     * [Golongan](Input-Data-Golongan)
-    * Produk
+    * [Produk](Input-Data-Produk)
     * Penyesuaian Stok
     * [Supplier](Input-Data-Supplier)
     * [Customer](Input-Data-Customer)

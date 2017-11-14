@@ -10,7 +10,9 @@ Data kartu digunakan untuk menginputkan data kartu yang diperlukan OpenRetail Ca
 
 Data golongan digunakan untuk menginputkan data golongan/kategori produk.
 
-## Data Produk
+## [Data Produk](Input-Data-Produk)
+
+Data produk digunakan untuk menginputkan data Produk yang diperlukan pada saat melakukan transaksi pembelian atau penjualan.
 
 ## Data Penyesuaian Stok
 

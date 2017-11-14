@@ -26,6 +26,8 @@ Data customer digunakan untuk menginputkan data customer yang diperlukan pada sa
 
 ## Data Dropshipper
 
+Data dropshipper digunakan untuk menginputkan data dropshipper yang diperlukan pada saat melakukan transaksi penjualan.
+
 ## Data Jabatan
 
 ## Data Karyawan

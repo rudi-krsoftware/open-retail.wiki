@@ -44,7 +44,7 @@ Panduan OpenRetail
     * [Impor Data Produk](Input-Data-Produk#impor-data-produk)
     * [Impor Data Supplier](Input-Data-Supplier#impor-data-supplier)
     * [Impor Data Customer](Input-Data-Customer#impor-data-customer)
-    * Impor Data Dropshipper
+    * [Impor Data Dropshipper](Input-Data-Dropshipper#impor-data-dropshipper)
 * [Input Data Referensi (Master Data)](Input-Data-Referensi)
     * [Kartu](Input-Data-Kartu)
     * [Golongan](Input-Data-Golongan)
@@ -52,7 +52,7 @@ Panduan OpenRetail
     * Penyesuaian Stok
     * [Supplier](Input-Data-Supplier)
     * [Customer](Input-Data-Customer)
-    * Dropshipper
+    * [Dropshipper](Input-Data-Dropshipper)
     * Jabatan
     * Karyawan
     * Jenis Pengeluaran

@@ -4,7 +4,7 @@
 
 ## Apa itu OpenRetail?
 
-[OpenRetail](https://github.com/rudi-krsoftware/open-retail) adalah software open source yang dikembangkan khusus untuk bidang usaha ritel, grosir, toko bangunan, toko komputer, toko buku, counter hp, pos, point of sale, kasir dan bidang usaha lainnya yang sejenis.
+[OpenRetail](https://github.com/rudi-krsoftware/open-retail) adalah software open source yang dikembangkan khusus untuk bidang usaha ritel, grosir, toko bangunan, toko komputer, toko buku, bengkel, counter hp, pos, point of sale, kasir dan bidang usaha lainnya yang sejenis.
 
 Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga yang bervariasi mulai dari ratusan hingga jutaan rupiah. Tapi untuk software yang gratis, open source dan berkualitas mungkin [OpenRetail](https://github.com/rudi-krsoftware/open-retail) adalah solusinya :-).
 
@@ -61,7 +61,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * [Impor Data Produk](Input-Data-Produk#impor-data-produk)
 * [Impor Data Supplier](Input-Data-Supplier#impor-data-supplier)
 * [Impor Data Customer](Input-Data-Customer#impor-data-customer)
-* Impor Data Dropshipper
+* [Impor Data Dropshipper](Input-Data-Dropshipper#impor-data-dropshipper)
 
 ## Panduan Penggunaan
 

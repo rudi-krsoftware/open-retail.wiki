@@ -21,7 +21,7 @@ Form ini digunakan untuk menginputkan data Produk yang diperlukan pada saat mela
    [[images/input-data-produk-03.png]]
    
    Selain harga jual retail, Anda juga bisa menentukan harga jual grosir sampai 3 level, caranya adalah dengan menentukan *jumlah minimal* untuk masing-masing harga grosir. 
-   Pada contoh gambar di atas, pelanggan akan mendapatkan harga *340.000* untuk pembelian minimal 5 item. Jadi untuk pembelian 1 - 4 item pelanggan tetap mendapatkan harga retail *350.000*.
+   Pada contoh gambar di atas, pelanggan akan mendapatkan harga *340.000* untuk pembelian minimal 5 item. Jadi untuk pembelian 1 - 4 item, pelanggan akan mendapatkan harga retail normal yaitu *350.000*.
    
 ## Mengubah Data Produk
 

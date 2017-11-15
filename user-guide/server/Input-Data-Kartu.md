@@ -16,7 +16,7 @@ Form ini digunakan untuk menginputkan data kartu yang diperlukan OpenRetail Cash
 
 1. Klik tombol Tambah (F8) pada daftar Kartu   
 
-   [[images/input-data-kartu-04.png]]
+   [[images/tombol-tambah-perbaiki-hapus.png]]
    
 1. Kemudian inputkan data-data yang dibutuhkan seperti nama kartu, setelah itu klik tombol Simpan (F11).   
    

@@ -54,7 +54,7 @@ Panduan OpenRetail
     * [Customer](Input-Data-Customer)
     * [Dropshipper](Input-Data-Dropshipper)
     * [Jabatan](Input-Data-Jabatan)
-    * Karyawan
+    * [Karyawan](Input-Data-Karyawan)
     * Jenis Pengeluaran
 * Input Data Transaksi
     * Pembelian Produk

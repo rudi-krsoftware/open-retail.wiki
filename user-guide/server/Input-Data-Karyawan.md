@@ -20,7 +20,7 @@ Form ini digunakan untuk menginputkan data karyawan yang diperlukan pada saat me
    
    [[images/input-data-karyawan-03.png]]
    
-   Khusus untuk informasi [Jabatan](Input-Data-Jabatan), harus Anda inputkan terlebih dulu datanya. Untuk tata caranya bisa Anda cek di [sini](Input-Data-Jabatan).
+   Khusus untuk informasi [Jabatan](Input-Data-Jabatan), harus Anda inputkan terlebih dulu datanya. Untuk langkah-langkahnya bisa Anda cek di [sini](Input-Data-Jabatan).
    
    Selain menginputkan data karyawan, Anda juga bisa mengatur jenis gaji masing-masing karyawan. Ada dua pilihan jenis gaji yaitu:
    

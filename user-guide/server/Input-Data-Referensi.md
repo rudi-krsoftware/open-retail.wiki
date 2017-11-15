@@ -36,4 +36,6 @@ Fitur input data jabatan digunakan untuk menginputkan data jabatan yang diperluk
 
 Fitur input data karyawan digunakan untuk menginputkan data karyawan yang diperlukan pada saat melakukan transaksi pengeluaran kasbon dan penggajian karyawan.
 
-## Data Jenis Pengeluaran
+## [Data Jenis Pengeluaran](Input-Data-Jenis-Pengeluaran)
+
+Fitur input data jenis pengeluaran digunakan untuk menginputkan data jenis pengeluaran/biaya yang diperlukan pada saat melakukan transaksi pengeluaran biaya.

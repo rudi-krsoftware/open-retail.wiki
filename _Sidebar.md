@@ -49,7 +49,7 @@ Panduan OpenRetail
     * [Kartu](Input-Data-Kartu)
     * [Golongan](Input-Data-Golongan)
     * [Produk](Input-Data-Produk)
-    * Penyesuaian Stok
+    * [Penyesuaian Stok](Input-Data-Penyesuaian-Stok)
     * [Supplier](Input-Data-Supplier)
     * [Customer](Input-Data-Customer)
     * [Dropshipper](Input-Data-Dropshipper)

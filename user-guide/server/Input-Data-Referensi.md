@@ -14,7 +14,9 @@ Fitur input data golongan digunakan untuk menginputkan data golongan/kategori pr
 
 Fitur input data produk digunakan untuk menginputkan data Produk yang diperlukan pada saat melakukan transaksi pembelian atau penjualan.
 
-## Data Penyesuaian Stok
+## [Data Penyesuaian Stok](Input-Data-Penyesuaian-Stok)
+
+Fitur input data penyesuaian stok digunakan untuk menginputkan data penyesuaian stok, jika memang diperlukan seperti ada produk yang hilang, rusak atau dipakai sendiri.
 
 ## [Data Supplier](Input-Data-Supplier)
 

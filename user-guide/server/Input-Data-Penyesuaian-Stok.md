@@ -24,6 +24,8 @@ Form ini digunakan untuk menginputkan data penyesuaian stok, jika memang diperlu
    
    [[images/input-data-penyesuaian-stok-04.png]]
    
+   Setelah itu akan tampil form hasil pencarian produk, jika memang ada data yang cocok dengan keyword pencarian berdasarkan kode/nama produk.
+   
    [[images/input-data-penyesuaian-stok-05.png]]
    
 ## Mengubah Data Penyesuaian Stok

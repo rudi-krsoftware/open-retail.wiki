@@ -71,7 +71,9 @@ Untuk panduan lengkap penggunaan [OpenRetail](https://github.com/rudi-krsoftware
 
 * [Melaporkan bug atau error](Tanya-Jawab#melaporkan-bug-atau-error)
 * [Permintaan fitur baru](Tanya-Jawab#permintaan-fitur-baru)
-
+* [Group OpenRetail](https://www.facebook.com/groups/OpenRetail) di Facebook
+  Group ini merupakan tempat berbagi informasi dan saling membantu menggunakan dan mengembangkan aplikasi [OpenRetail](https://github.com/rudi-krsoftware/open-retail)
+   
 ## Dukung Pengembangan Project OpenRetail
 
 [OpenRetail](https://github.com/rudi-krsoftware/open-retail) adalah software gratis di bawah lisensi Apache, namun jika Anda merasakan manfaat dari software ini, Anda dapat berkontribusi dalam pengembangannya :-). Untuk informasinya bisa Anda cek di [sini](Cara-Berkontribusi).

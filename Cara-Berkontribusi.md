@@ -2,6 +2,7 @@ Bagaimana cara mendukung pengembangan OpenRetail? Ada beberapa cara yang bisa di
 
 * Membantu menulis kode atau [petunjuk penggunaan OpenRetail](Home)
 * Mempromosikan OpenRetail di blog, twitter atau facebook Anda
+* Memasang [banner](images/banner-small.png) OpenRetail di blog atau website resmi Anda
 * Merekomendasikan OpenRetail ke teman atau kolega Anda
 * Like Fan Page https://www.facebook.com/openretail/
 * Dan terakhir yang paling saya suka yaitu, donasi :-)

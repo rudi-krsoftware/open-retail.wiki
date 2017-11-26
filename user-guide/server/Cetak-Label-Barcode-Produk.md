@@ -33,8 +33,8 @@ Form ini digunakan untuk mencetak barcode kode produk menggunakan kertas stiker 
    Dan ini adalah hasilnya:
    
    [[images/cetak-label-barcode-07.jpg]]
-   
-   Contoh mencetak di posisi tertentu:
+      
+   Posisi cetak juga bisa di atur di posisi tertentu, contoh:
    
    [[images/cetak-label-barcode-08.png]]
    

@@ -14,6 +14,10 @@ Fitur input data golongan digunakan untuk menginputkan data golongan/kategori pr
 
 Fitur input data produk digunakan untuk menginputkan data Produk yang diperlukan pada saat melakukan transaksi pembelian atau penjualan.
 
+## [Cetak Label Barcode Produk](Cetak-Label-Barcode-Produk)
+
+Fitur ini digunakan untuk mencetak barcode kode produk menggunakan kertas stiker atau label biasa. Jadi tidak perlu printer barcode khusus untuk mencetak label barcode menggunakan OpenRetail.
+
 ## [Data Penyesuaian Stok](Input-Data-Penyesuaian-Stok)
 
 Fitur input data penyesuaian stok digunakan untuk menginputkan data penyesuaian stok, jika memang diperlukan seperti ada produk yang hilang, rusak atau dipakai sendiri.

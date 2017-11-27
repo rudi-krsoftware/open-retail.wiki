@@ -15,7 +15,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * **[Referensi/Master Data](Input-Data-Referensi)** (Kartu, Golongan, Produk, Cetak Label Barcode Produk, Penyesuaian Stok, Supplier, Customer, Dropshipper, Jabatan, Karyawan, Jenis Pengeluaran)
 * **Transaksi** (Pembelian Produk, Pembayaran Hutang Pembelian Produk, Retur Pembelian Produk, Penjualan Produk, Pembayaran Piutang Penjualan Produk, Retur Penjualan Produk)
 * **Pengeluaran Biaya** (Pengeluaran Biaya, Kasbon, Penggajian Karyawan)
-* **Laporan** (Pembelian Produk, Hutang Pembelian Produk, Pembayaran Hutang Pembelian Produk, Kartu Hutang Pembelian Produk, Retur Pembelian Produk, Pembelian, Penjualan Produk, Penjualan Per Produk, Penjualan Per Kasir, Penjualan Produk Favorit, Customer Produk, Piutang Penjualan Produk, Pembayaran Piutang Penjualan Produk, Kartu Piutang Penjualan Produk, Retur Penjualan Produk, Penjualan, Stok Produk, Penyesuaian Stok, Pengeluaran Biaya, Kasbon, Penggajian Karyawan, Pemasukan dan Pengeluaran)
+* **Laporan** (Pembelian Produk, Hutang Pembelian Produk, Pembayaran Hutang Pembelian Produk, Kartu Hutang Pembelian Produk, Retur Pembelian Produk, Pembelian, Penjualan Produk, Penjualan Per Produk, Penjualan Per Kasir, Penjualan Produk Favorit, Customer Produk, Piutang Penjualan Produk, Pembayaran Piutang Penjualan Produk, Kartu Piutang Penjualan Produk, Retur Penjualan Produk, Penjualan, Stok Produk, Penyesuaian Stok, Kartu Stok Produk, Pengeluaran Biaya, Kasbon, Penggajian Karyawan, Pemasukan dan Pengeluaran)
 * **Pengaturan** (Profil Perusahaan, Pengaturan Umum, Hak Akses Aplikasi, Manajemen Operator)
 * **Online Update**
 

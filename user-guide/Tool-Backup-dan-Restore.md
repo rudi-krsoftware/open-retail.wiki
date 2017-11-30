@@ -32,7 +32,7 @@ Berikut langkah-langkah untuk melakukan backup database:
 
    Backup sebaiknya dilakukan secara rutin, misal setelah toko tutup atau minimal seminggu sekali.
 
-1. Untuk memmulai proses backup, klik tombol proses
+1. Untuk memulai proses backup, klik tombol proses
 
    [[images/backup-restore-database-05.png]]
 
@@ -62,7 +62,7 @@ Berikut langkah-langkah untuk melakukan restore database:
 
    * Jangan melakukan restore database jika tidak terjadi masalah dengan database OpenRetail.
 
-1. Untuk memmulai proses restore, klik tombol proses
+1. Untuk memulai proses restore, klik tombol proses
 
    [[images/backup-restore-database-08.png]]
 

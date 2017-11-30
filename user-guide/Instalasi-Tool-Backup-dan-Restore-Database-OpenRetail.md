@@ -1,14 +1,14 @@
 Sebelum melakukan instalasi Tool Backup dan Restore Database OpenRetail, pastikan Anda sudah mendownload file instalasinya. Ada dua file instalasi yang harus Anda download, disesuaikan dengan versi windows yang Anda gunakan.
 
-1. Untuk pengguna Windows XP, Windows Server 2003, Windows Vista, Windows Server 2008 dan Windows 7, file yang harus Anda download adalah file **BackupAndRestoreOpenRetailDatabase-dotNetFx40-Setup.exe**.
-1. Sedangkan untuk pengguna Windows 8, Windows Server 2012, Windows 10 dan Windows versi terbaru, file yang harus Anda download adalah file **BackupAndRestoreOpenRetailDatabase-Setup.exe**
+1. Untuk pengguna Windows XP, Windows Server 2003, Windows Vista, Windows Server 2008 dan Windows 7, file yang harus Anda download adalah file **ToolBackupAndRestoreOpenRetailDatabase-dotNetFx40-Setup.exe**.
+1. Sedangkan untuk pengguna Windows 8, Windows Server 2012, Windows 10 dan Windows versi terbaru, file yang harus Anda download adalah file **ToolBackupAndRestoreOpenRetailDatabase-Setup.exe**
 
 Jadi pastikan Anda mendownload versi terbaru dari Tool Backup dan Restore Database OpenRetail di[sini](https://github.com/rudi-krsoftware/open-retail/releases/latest). Tool Backup dan Restore Database OpenRetail ini bisa Anda install di pc/mesin client atau server.
 
 Proses intalasi Tool Backup dan Restore Database OpenRetail sangatlah mudah, sama seperti proses instalasi program lainnya di windows. Berikut langkah-langkahnya:
 
-1. Jalankan file instalasi Database OpenRetail dengan cara klik ganda file
-BackupAndRestoreOpenRetailDatabase-Setup.exe atau BackupAndRestoreOpenRetailDatabase-dotNetFx40-Setup.exe
+1. Jalankan file instalasi Tool Backup dan Restore Database OpenRetail dengan cara klik ganda file
+ToolBackupAndRestoreOpenRetailDatabase-Setup.exe atau ToolBackupAndRestoreOpenRetailDatabase-dotNetFx40-Setup.exe
 
    [[images/instalasi-tool-backup-restore-01.png]]
 
@@ -20,7 +20,7 @@ BackupAndRestoreOpenRetailDatabase-Setup.exe atau BackupAndRestoreOpenRetailData
 
    [[images/instalasi-tool-backup-restore-03.png]]
    
-   Secara default lokasi instalasi akan diletakkan di folder **C:\BackupAndRestoreOpenRetailDatabase**, tapi Anda bisa menggantinya dengan menekan tombol Jelajahi...
+   Secara default lokasi instalasi akan diletakkan di folder **C:\ToolBackupAndRestoreOpenRetailDatabase**, tapi Anda bisa menggantinya dengan menekan tombol Jelajahi...
    
    Kemudian klik tombol Lanjut >
    

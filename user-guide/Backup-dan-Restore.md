@@ -4,7 +4,7 @@ Tool *Backup dan Restore Database OpenRetail* digunakan untuk keperluan Maintena
 
 Setelah proses [instalasi](Instalasi-Tool-Backup-dan-Restore-Database-OpenRetail) selesai, tool *Backup dan Restore Database OpenRetail* siap untuk dijalankan. Adapun langkah-langkahnya seperti berikut:
 
-1. Klik ganda icon Backup dan Restore OpenRetail Database yang ada di desktop atau bisa juga melalui menu Start -> All Programs -> Backup dan Restore OpenRetail Database -> Backup dan Restore OpenRetail Database
+1. Klik ganda icon Tool Backup dan Restore OpenRetail Database yang ada di desktop atau bisa juga melalui menu Start -> All Programs -> Tool Backup dan Restore OpenRetail Database -> Tool Backup dan Restore OpenRetail Database
 
    [[images/backup-restore-database-01.png]]
 

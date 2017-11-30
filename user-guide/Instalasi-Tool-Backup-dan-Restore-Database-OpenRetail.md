@@ -3,7 +3,7 @@ Sebelum melakukan instalasi Tool Backup dan Restore Database OpenRetail, pastika
 1. Untuk pengguna Windows XP, Windows Server 2003, Windows Vista, Windows Server 2008 dan Windows 7, file yang harus Anda download adalah file **BackupAndRestoreOpenRetailDatabase-dotNetFx40-Setup.exe**.
 1. Sedangkan untuk pengguna Windows 8, Windows Server 2012, Windows 10 dan Windows versi terbaru, file yang harus Anda download adalah file **BackupAndRestoreOpenRetailDatabase-Setup.exe**
 
-Jadi pastikan Anda mendownload versi terbaru dari Tool Backup dan Restore Database OpenRetail di[sini](https://github.com/rudi-krsoftware/open-retail/releases/latest).
+Jadi pastikan Anda mendownload versi terbaru dari Tool Backup dan Restore Database OpenRetail di[sini](https://github.com/rudi-krsoftware/open-retail/releases/latest). Tool Backup dan Restore Database OpenRetail ini bisa Anda install di pc/mesin client atau server.
 
 Proses intalasi Tool Backup dan Restore Database OpenRetail sangatlah mudah, sama seperti proses instalasi program lainnya di windows. Berikut langkah-langkahnya:
 

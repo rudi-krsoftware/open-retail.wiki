@@ -102,5 +102,5 @@ Panduan OpenRetail
     * [Online Update](Update#online-update)
     * [Manual Update](Update#manual-update)
 
-### Database
-* [Backup dan Restore](Backup-dan-Restore)
+### Maintenance Data
+* [Tool Backup dan Restore](Tool-Backup-dan-Restore)

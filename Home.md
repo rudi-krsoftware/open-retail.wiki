@@ -46,9 +46,9 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * [Online Update](Update#online-update)
 * [Manual Update](Update#manual-update)
 
-## Backup dan Restore
+## Maintenance Data
 
-* [Backup dan Restore](Backup-dan-Restore)
+* [Tool Backup dan Restore](Tool-Backup-dan-Restore)
 
 ## Screenshot
 

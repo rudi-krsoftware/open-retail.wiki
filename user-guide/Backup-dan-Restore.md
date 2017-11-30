@@ -56,7 +56,11 @@ Berikut langkah-langkah untuk melakukan restore database:
 
    [[images/backup-restore-database-07.png]]
 
-   Peringatan: **Restore database akan menggantikan seluruh isi database, sehingga data yang ada sebelumnya akan terhapus.** Jadi harus hati-hati dalam memilih file backup database yang akan direstore.
+   **Peringatan:**
+   
+   1. Restore database akan menggantikan seluruh isi database, sehingga data yang ada sebelumnya akan terhapus. Jadi harus hati-hati dalam memilih file backup database yang akan direstore.
+
+   1. Jangan melakukan restore database jika tidak terjadi masalah dengan database OpenRetail.
 
 1. Untuk memmulai proses restore, klik tombol proses
 

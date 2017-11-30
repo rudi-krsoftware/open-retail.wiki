@@ -14,6 +14,10 @@ Berisi petunjuk untuk melakukan instalasi aplikasi OpenRetail versi Server. Apli
 
 Berisi petunjuk untuk melakukan instalasi database OpenRetail. Database digunakan sebagai tempat untuk penyimpanan data.
 
+## [Instalasi Tool Backup dan Restore Database OpenRetail](Instalasi-Tool-Backup-dan-Restore-Database-OpenRetail)
+
+Berisi petunjuk untuk melakukan instalasi tool Backup dan Restore Database OpenRetail. Tool ini digunakan untuk keperluan Maintenance data toko, berfungsi untuk membuat salinan/duplikasi database dalam bentuk file (Backup) dan sewaktu-waktu bisa digunakan untuk keperluan restore data apabila terjadi kerusakan pada pc/server yang digunakan sebagai tempat penyimpanan database.
+
 ## [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
 
 Berisi informasi tentang pengaturan resolusi monitor untuk mengoptimalkan tampilkan/interface aplikasi OpenRetail.

@@ -38,6 +38,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 * [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
 * [Instalasi OpenRetail Server](Instalasi-OpenRetail-Server)
 * [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)
+* [Instalasi Tool Backup dan Restore Database OpenRetail](Instalasi-Tool-Backup-dan-Restore-Database-OpenRetail)
 * [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
 
 ### [Update](Update)
@@ -47,8 +48,7 @@ Saat ini pilihan software untuk usaha retil memang banyak ditambah lagi harga ya
 
 ## Backup dan Restore
 
-* Backup dan Restore
-* Backup Online
+* [Backup dan Restore](Backup-dan-Restore)
 
 ## Screenshot
 

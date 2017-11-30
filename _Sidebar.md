@@ -21,6 +21,7 @@ Panduan OpenRetail
 * [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
 * [Instalasi OpenRetail Server](Instalasi-OpenRetail-Server)
 * [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)
+* [Instalasi Tool Backup dan Restore Database OpenRetail](Instalasi-Tool-Backup-dan-Restore-Database-OpenRetail)
 * [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)
 
 ### Panduan Penggunaan OpenRetail Cashier
@@ -102,5 +103,4 @@ Panduan OpenRetail
     * [Manual Update](Update#manual-update)
 
 ### Database
-* Backup dan Restore
-* Backup Online
+* [Backup dan Restore](Backup-dan-Restore)

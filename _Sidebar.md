@@ -59,12 +59,14 @@ Panduan OpenRetail
     * [Karyawan](Input-Data-Karyawan)
     * [Jenis Pengeluaran](Input-Data-Jenis-Pengeluaran)
 * Input Data Transaksi
-    * Pembelian Produk
-    * Pembayaran Hutang Pembelian Produk
-    * Retur Pembelian Produk
-    * Penjualan Produk
-    * Pembayaran Piutang Penjualan Produk
-    * Retur Penjualan Produk
+    * Pembelian
+        * Pembelian Produk
+        * Pembayaran Hutang Pembelian Produk
+        * Retur Pembelian Produk
+    * Penjualan    
+        * Penjualan Produk
+        * Pembayaran Piutang Penjualan Produk
+        * Retur Penjualan Produk
 * Input Data Pengeluaran
     * Pengeluaran Biaya
     * Kasbon

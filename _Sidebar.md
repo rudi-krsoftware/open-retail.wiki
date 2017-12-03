@@ -58,9 +58,9 @@ Panduan OpenRetail
     * [Jabatan](Input-Data-Jabatan)
     * [Karyawan](Input-Data-Karyawan)
     * [Jenis Pengeluaran](Input-Data-Jenis-Pengeluaran)
-* Input Data Transaksi
+* [Input Data Transaksi](Input-Data-Transaksi)
     * Pembelian
-        * Pembelian Produk
+        * [Pembelian Produk](Input-Data-Transaksi-Pembelian)
         * Pembayaran Hutang Pembelian Produk
         * Retur Pembelian Produk
     * Penjualan    

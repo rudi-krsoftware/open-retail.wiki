@@ -20,6 +20,8 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
 
    Untuk menampilkan data pembelian berdasarkan supplier tertentu atau berdasarkan keterangan pembelian, Anda bisa menggunakan kotak input pencarian. Caranya adalah dengan mengetikkan nama supplier tidak harus lengkap, misal nama supplier adalah *Sigma Komputer*, jadi Anda cukup mengetikkan *sigma* atau *komputer* saja kemudian diakhiri dengan menekan tombol Enter atau dengan menekan tombol [[images/tombol-cari.png]].
 
+   [[images/input-data-transaksi-pembelian-12.png]]
+
 ## Menambah Data Pembelian
 
 1. Klik tombol Tambah (F8) pada daftar Pembelian   

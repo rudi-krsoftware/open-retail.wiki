@@ -33,14 +33,23 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
    - Nota, secara otomatis sudah terisi dengan format tahun-bulan-hari-nomor urut transaksi, tapi nilainya masih bisa Anda ganti dengan nomor nota asli dari supplier.
    - Tanggal transaksi, diinputkan sesuai tanggal dari nota supplier.
    - Status nota, tunai atau kredit. Jika nota kredit tentukan juga tanggal temponya.
-   - Nama supplier, Anda isikan dengan cara mengetikkan nama supplier tidak harus lengkap, misal nama supplier adalah Sigma Komputer, jadi kita cukup mengetikkan sigma atau komputer saja kemudian diakhiri dengan menekan tombol Enter.
+   - Nama supplier, Anda isikan dengan cara mengetikkan nama supplier tidak harus lengkap, misal nama supplier adalah Sigma Komputer, jadi cukup mengetikkan sigma atau komputer saja kemudian diakhiri dengan menekan tombol Enter.
       
       [[images/input-data-transaksi-pembelian-06.png]]
       
-      Jika ada beberapa supplier yang namanya sesuai dengan kata kunci pencarian, maka akan ditampilkan dialog untuk memilih supplier.
+      Jika ada beberapa supplier yang namanya sesuai dengan kata kunci pencarian, maka akan ditampilkan dialog untuk memilih supplier.      
 
       [[images/input-data-transaksi-pembelian-07.png]]
+
+      Anda tinggal pilih nama supplier yang benar, kemudian klik tombol Pilih atau dengan menekan shortcut F10.
+
    - Keterangan, diisikan dengan keterangan tambahan (optional)
+   - Item Produk (TODO)
+   - Jika ada produk yang datanya memang belum ada, Anda bisa langsung menginputkan datanya dengan menekan tombol shortcut F1. Begitu juga jika ada supplier susulan Anda bisa langusung menginputkannya dengan menekan tombol shortcut F2.
+   - Aktifkan pilihan *Cetak Nota Beli* jika Anda ingin mencetak nota pembelian setelah selesai menginputkan data.
+   - Untuk diskon dan ppn, sifatnya optional, inputkan saja datanya jika dibutuhkan. 
+   - Jika semua data sudah diinputkan, anda tinggal klik tombol Simpan (F11) untuk menyimpan data pembelian.
+
    
 ## Mengubah Data Pembelian
 

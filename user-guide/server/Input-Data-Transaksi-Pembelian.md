@@ -18,7 +18,7 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
 
    [[images/input-data-transaksi-pembelian-04.png]]
 
-## Menambah Data Pembelian (TODO: lanjut disini)
+## Menambah Data Pembelian
 
 1. Klik tombol Tambah (F8) pada daftar Pembelian   
 
@@ -29,7 +29,10 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
    [[images/input-data-transaksi-pembelian-05.png]]
 
    Keterangan gambar:
-   1. 
+
+   1. Nota, secara otomatis sudah terisi dengan format tahun-bulan-hari-nomor urut transaksi, tapi nilainya masih bisa Anda ganti dengan nomor nota asli dari supplier.
+   2. Tanggal transaksi, diinputkan sesuai tanggal dari nota supplier.
+   3. Status nota, tunai atau kredit. Jika nota kredit tentukan juga tanggal temponya.   
    
 ## Mengubah Data Pembelian
 

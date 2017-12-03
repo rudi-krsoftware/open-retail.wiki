@@ -18,6 +18,8 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
 
    [[images/input-data-transaksi-pembelian-04.png]]
 
+   Untuk menampilkan data pembelian berdasarkan supplier tertentu atau berdasarkan keterangan pembelian, Anda bisa menggunakan kotak input pencarian. Caranya adalah dengan mengetikkan nama supplier tidak harus lengkap, misal nama supplier adalah *Sigma Komputer*, jadi Anda cukup mengetikkan *sigma* atau *komputer* saja kemudian diakhiri dengan menekan tombol Enter atau dengan menekan tombol [[images/tombol-cari.png]].
+
 ## Menambah Data Pembelian
 
 1. Klik tombol Tambah (F8) pada daftar Pembelian   
@@ -33,7 +35,7 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
    - Nota, secara otomatis sudah terisi dengan format tahun-bulan-hari-nomor urut transaksi, tapi nilainya masih bisa Anda ganti dengan nomor nota asli dari supplier.
    - Tanggal transaksi, diinputkan sesuai tanggal dari nota supplier.
    - Status nota, tunai atau kredit. Jika nota kredit tentukan juga tanggal temponya.
-   - Nama supplier, Anda isikan dengan cara mengetikkan nama supplier tidak harus lengkap, misal nama supplier adalah Sigma Komputer, jadi cukup mengetikkan sigma atau komputer saja kemudian diakhiri dengan menekan tombol Enter.
+   - Nama supplier, Anda isikan dengan cara mengetikkan nama supplier tidak harus lengkap, misal nama supplier adalah *Sigma Komputer*, jadi cukup mengetikkan *sigma* atau *komputer* saja kemudian diakhiri dengan menekan tombol Enter.
       
       [[images/input-data-transaksi-pembelian-06.png]]
       

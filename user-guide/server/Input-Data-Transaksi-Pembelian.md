@@ -1,0 +1,44 @@
+Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum melakukan transaksi pastikan data-data [supplier](Input-Data-Supplier) dan [produk](Input-Data-Produk) sudah Anda inputkan.
+
+## Melihat Data Pembelian
+
+1. Klik menu Transaksi, kemudian pilih sub menu Pembelian Produk
+
+   [[images/input-data-transaksi-pembelian-01.png]]
+   
+1. Setelah itu akan tampil data Pembelian
+
+   [[images/input-data-transaksi-pembelian-02.png]]
+
+   Secara default data yang ditampilkan adalah data transaksi harian, Anda bisa merubah perilaku ini dengan mengganti nilai tanggal awal dan akhir kemudian tekan tombol [[images/tombol-cari.png]]
+   
+   [[images/input-data-transaksi-pembelian-03.png]]
+
+   Anda juga bisa menampilkan semua data dengan mengaktifkan pilihan [[images/checkbox-tampilkan-semua.png]]
+
+   [[images/input-data-transaksi-pembelian-04.png]]
+
+## Menambah Data Pembelian (TODO: lanjut disini)
+
+1. Klik tombol Tambah (F8) pada daftar Pembelian   
+
+   [[images/tombol-tambah-perbaiki-hapus.png]]
+   
+1. Kemudian inputkan data-data yang dibutuhkan seperti nota pembelian, tanggal, status, supplier dan informasi penting lainnya setelah itu klik tombol Simpan (F11).   
+   
+   [[images/input-data-transaksi-pembelian-05.png]]
+
+   Keterangan gambar:
+   1. 
+   
+## Mengubah Data Pembelian
+
+1. Pilih salah satu data dari daftar Pembelian, kemudian klik tombol Perbaiki (F9)   
+
+1. Lakukan perubahan data, kemudian klik tombol Simpan (F11)   
+   
+## Menghapus Data Pembelian
+
+1. Pilih salah satu data dari daftar Pembelian   
+
+1. Kemudian klik tombol Hapus (F10)   

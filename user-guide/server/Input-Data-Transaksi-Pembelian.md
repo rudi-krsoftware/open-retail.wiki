@@ -44,12 +44,30 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
       Anda tinggal pilih nama supplier yang benar, kemudian klik tombol Pilih atau dengan menekan shortcut F10.
 
    - Keterangan, diisikan dengan keterangan tambahan (optional)
-   - Item Produk (TODO)
-   - Jika ada produk yang datanya memang belum ada, Anda bisa langsung menginputkan datanya dengan menekan tombol shortcut F1. Begitu juga jika ada supplier susulan Anda bisa langusung menginputkannya dengan menekan tombol shortcut F2.
-   - Aktifkan pilihan *Cetak Nota Beli* jika Anda ingin mencetak nota pembelian setelah selesai menginputkan data.
-   - Untuk diskon dan ppn, sifatnya optional, inputkan saja datanya jika dibutuhkan. 
-   - Jika semua data sudah diinputkan, anda tinggal klik tombol Simpan (F11) untuk menyimpan data pembelian.
+   - Item Produk, untuk menginputkan datanya ada dua cara yaitu:
 
+      - Menginputkan kode produk di kolom kode produk. Kode produk yang diinputkan harus lengkap kemudian tekan tombol enter. Untuk kode produk yang sudah ada barcodenya, Anda juga bisa menggunakan bantuan barcode scanner.
+
+         [[images/input-data-transaksi-pembelian-08.png]]
+
+      - Jika kode produk tidak ditemukan atau barcode scanner gagal membaca barcode produk, Anda bisa menginputkan item produk berdasarkan nama produk. Caranya kode produk di kolom kode produk Anda kosongkan, kemudian tekan tombol enter, setelah itu cursor akan berpindah ke kolom nama produk. Di kolom nama produk Anda cukup mengetikkan kata kunci dari nama produk. Contoh nama produk adalah *Access Point TPLINK TC-WA 500G*, di kolom nama produk Anda cukup mengetikkan *Access* atau kata kunci lainnya misal *Point* atau *TPLINK*, kemudian tekan tombol enter.
+
+         [[images/input-data-transaksi-pembelian-09.png]]
+
+         Jika ada beberapa produk yang namanya sesuai dengan kata kunci pencarian, maka akan ditampilkan dialog untuk memilih produk.
+
+         [[images/input-data-transaksi-pembelian-10.png]]
+
+         Anda tinggal pilih nama produk yang benar, kemudian klik tombol Pilih atau dengan menekan shortcut F10.
+
+     Setelah itu Anda tinggal melengkapi kolom-kolom lainnya seperti *jumlah*, *diskon* dan *harga*, untuk sub total sudah otomatis terisi.
+
+     [[images/input-data-transaksi-pembelian-11.png]]
+      
+   - Untuk isian diskon dan ppn, sifatnya optional, inputkan saja datanya jika dibutuhkan. 
+   - Jika ada produk yang datanya memang belum ada, Anda bisa langsung menginputkan datanya dengan menekan tombol shortcut F1. Begitu juga jika ada supplier susulan Anda bisa langusung menginputkannya dengan menekan tombol shortcut F2.
+   - Aktifkan pilihan *Cetak Nota Beli* jika Anda ingin mencetak nota pembelian setelah selesai menginputkan data.   
+   - Jika semua data sudah diinputkan, anda tinggal klik tombol Simpan (F11) untuk menyimpan data pembelian.
    
 ## Mengubah Data Pembelian
 

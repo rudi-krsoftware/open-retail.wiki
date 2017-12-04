@@ -18,6 +18,7 @@ Panduan OpenRetail
 
 ### [Panduan Instalasi OpenRetail](Panduan-Instalasi-OpenRetail)
 * [Kebutuhan Sistem](Kebutuhan-Sistem-Untuk-Menjalankan-OpenRetail)
+* Arsitektur OpenRetail
 * [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
 * [Instalasi OpenRetail Server](Instalasi-OpenRetail-Server)
 * [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)

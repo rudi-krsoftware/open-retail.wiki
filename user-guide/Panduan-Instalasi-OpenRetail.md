@@ -2,6 +2,10 @@
 
 Berisi informasi tentang kebutuhan sistem (hardware dan software) untuk menjalankan atau mengoptimalkan penggunaan OpenRetail.
 
+## Arsitektur OpenRetail
+
+Berisi informasi tentang arsitektur yang bisa digunakan untuk mengimplementasikan OpenRetail.
+
 ## [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
 
 Berisi petunjuk untuk melakukan instalasi aplikasi OpenRetail versi Kasir. Aplikasi ini hanya mempunyai module penjualan, jadi sangat cocok untuk ditempatkan di bagian front end/Kasir.

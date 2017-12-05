@@ -1,6 +1,6 @@
 Berikut adalah module-module yang berhubungan dengan pengaturan aplikasi.
 
-## Profil Perusahaan
+## [Profil Perusahaan](Input-Data-Profil-Perusahaan)
 
 Fitur ini digunakan untuk menginputkan data identitas usaha Anda seperti nama perusahaan, alamat, kota dan informasi penting lainnya.
 

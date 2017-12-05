@@ -96,8 +96,8 @@ Panduan OpenRetail
     * Kasbon
     * Penggajian Karyawan
     * Pemasukan dan Pengeluaran
-* Pengaturan
-    * Profil Perusahaan
+* [Pengaturan](Input-Data-Pengaturan)
+    * [Profil Perusahaan](Input-Data-Profil-Perusahaan)
     * Pengaturan Umum
     * Hak Akses Aplikasi
     * Manajemen Operator

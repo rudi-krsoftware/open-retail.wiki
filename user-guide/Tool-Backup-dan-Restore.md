@@ -1,4 +1,4 @@
-Tool *Backup dan Restore Database OpenRetail* digunakan untuk keperluan Maintenance data toko, berfungsi untuk membuat salinan/duplikasi database dalam bentuk file (Backup) dan sewaktu-waktu bisa digunakan untuk keperluan restore data apabila terjadi kerusakan pada pc/server yang digunakan sebagai tempat penyimpanan database.
+Tool *Backup dan Restore Database OpenRetail* digunakan untuk keperluan maintenance database server OpenRetail. Tool ini berfungsi untuk membuat salinan/duplikasi database dalam bentuk file (Backup) dan sewaktu-waktu bisa digunakan untuk keperluan restore data apabila terjadi kerusakan pada pc/server yang digunakan sebagai tempat penyimpanan database.
 
 ## Menjalankan Tool Backup dan Restore Database OpenRetail
 

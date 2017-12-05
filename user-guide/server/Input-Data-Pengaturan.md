@@ -6,7 +6,7 @@ Fitur ini digunakan untuk menginputkan data identitas usaha Anda seperti nama pe
 
 ## Pengaturan Umum
 
-Fitur ini digunakan untuk menginputkan data konfigurasi umum yang berhubungan dengan aplikasi seperti pemilihan nama dan jenis printer, informasi nota penjualan dan informasi penting lainnya.
+Fitur ini digunakan untuk menginputkan data konfigurasi umum yang berhubungan dengan setting aplikasi seperti pemilihan nama dan jenis printer, informasi nota penjualan dan informasi penting lainnya.
 
 ## Hak Akses Aplikasi
 

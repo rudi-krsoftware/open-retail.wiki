@@ -4,7 +4,7 @@ Berikut adalah module-module yang berhubungan dengan pengaturan aplikasi.
 
 Fitur ini digunakan untuk menginputkan data identitas usaha Anda seperti nama perusahaan, alamat, kota dan informasi penting lainnya.
 
-## Pengaturan Umum
+## [Pengaturan Umum](Input-Data-Pengaturan-Umum)
 
 Fitur ini digunakan untuk menginputkan data konfigurasi umum yang berhubungan dengan setting aplikasi seperti pemilihan nama dan jenis printer, informasi nota penjualan dan informasi penting lainnya.
 

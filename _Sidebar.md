@@ -98,7 +98,7 @@ Panduan OpenRetail
     * Pemasukan dan Pengeluaran
 * [Pengaturan](Input-Data-Pengaturan)
     * [Profil Perusahaan](Input-Data-Profil-Perusahaan)
-    * Pengaturan Umum
+    * [Pengaturan Umum](Input-Data-Pengaturan-Umum)
     * Hak Akses Aplikasi
     * Manajemen Operator
 * [Update](Update)

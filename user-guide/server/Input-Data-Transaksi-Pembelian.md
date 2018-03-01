@@ -67,10 +67,10 @@ Form ini digunakan untuk menginputkan data transaksi pembelian produk. Sebelum m
      Setelah itu Anda tinggal melengkapi kolom-kolom lainnya seperti *jumlah*, *diskon* dan *harga*, untuk sub total sudah otomatis terisi.
 
      [[images/input-data-transaksi-pembelian-11.png]]
-      
-   - Untuk isian diskon dan ppn, sifatnya optional, inputkan saja datanya jika dibutuhkan. 
+         
    - Jika ada produk yang datanya memang belum ada, Anda bisa langsung menginputkan datanya dengan menekan tombol shortcut F1. Begitu juga jika ada supplier susulan Anda bisa langusung menginputkannya dengan menekan tombol shortcut F2.
-   - Aktifkan pilihan *Cetak Nota Beli* jika Anda ingin mencetak nota pembelian setelah selesai menginputkan data.   
+   - Aktifkan pilihan *Cetak Nota Beli* jika Anda ingin mencetak nota pembelian setelah selesai menginputkan data.      
+   - Untuk isian diskon dan ppn, sifatnya optional, inputkan saja datanya jika dibutuhkan. 
    - Jika semua data sudah diinputkan, anda tinggal klik tombol Simpan (F11) untuk menyimpan data pembelian.
    
 ## Mengubah Data Pembelian

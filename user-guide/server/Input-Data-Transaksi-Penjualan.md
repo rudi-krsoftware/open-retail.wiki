@@ -76,7 +76,7 @@ Form ini digunakan untuk menginputkan data transaksi penjualan produk. Sebelum m
    - Jika ada produk yang datanya memang belum ada, Anda bisa langsung menginputkan datanya dengan menekan tombol shortcut F1. Begitu juga jika ada customer susulan Anda bisa langusung menginputkannya dengan menekan tombol shortcut F2.
    - Aktifkan pilihan *Cetak Nota Jual* jika Anda ingin mencetak nota penjualan setelah selesai menginputkan data.   
    - Aktifkan pilihan *Dropship* jika Anda ingin menginputkan data dropshipper.         
-   - Untuk informasi ongkos kirim, sistem ini terintegrasi dengan informasi ongkos kirim dari sistem raja ongkir. Cocok untuk Anda yang mempunyai usaha toko online.
+   - Untuk informasi ongkos kirim, sistem ini terintegrasi dengan informasi ongkos kirim dari sistem raja ongkir. Cocok bagi Anda yang mempunyai usaha toko online untuk mengetahui informasi ongkos kirim.
    - Untuk isian diskon, ppn dan informasi lainnya yang sifatnya optional, inputkan saja datanya jika dibutuhkan.    
    - Jika semua data sudah diinputkan, anda tinggal klik tombol Simpan (F11) untuk menyimpan data penjualan.
    

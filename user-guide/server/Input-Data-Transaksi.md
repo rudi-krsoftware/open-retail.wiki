@@ -12,7 +12,7 @@ Fitur input data transaksi ini digunakan untuk menginputkan data transaksi pemba
 
 Fitur input data transaksi ini digunakan untuk menginputkan data transaksi retur pembelian produk.
 
-## Penjualan Produk
+## [Penjualan Produk](Input-Data-Transaksi-Penjualan)
 
 Fitur input data transaksi ini digunakan untuk menginputkan data transaksi penjualan produk.
 

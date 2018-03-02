@@ -65,7 +65,7 @@ Panduan OpenRetail
         * Pembayaran Hutang Pembelian Produk
         * Retur Pembelian Produk
     * Penjualan    
-        * Penjualan Produk
+        * [Penjualan Produk](Input-Data-Transaksi-Penjualan)
         * Pembayaran Piutang Penjualan Produk
         * Retur Penjualan Produk
 * Input Data Pengeluaran

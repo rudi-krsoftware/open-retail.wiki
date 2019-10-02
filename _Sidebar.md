@@ -31,6 +31,8 @@ Panduan OpenRetail
     * [Data Transaksi](Screenshot-Data-Transaksi-OpenRetail-Cashier)
 	* [Laporan](Screenshot-Data-Laporan-OpenRetail-Cashier)
 * [Menjalankan OpenRetail Cashier](Menjalankan-OpenRetail-Cashier)
+* [Pengaturan](Input-Data-Pengaturan-Cashier)
+    * [Pengaturan Aplikasi](Input-Data-Pengaturan-Aplikasi)
 
 ### Panduan Penggunaan OpenRetail Server
 * [Screenshot](Screenshot-OpenRetail-Server)

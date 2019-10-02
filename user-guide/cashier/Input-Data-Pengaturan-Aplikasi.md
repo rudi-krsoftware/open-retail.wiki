@@ -1,4 +1,4 @@
-OpenRetail mendukung banyak jenis printer seperti InkJet/Laserjet, dot matrix dan juga mini pos (ukuran 80mm dan 58mm). Berikut langkah-langkah untuk mengatur printer :
+OpenRetail mendukung banyak jenis printer seperti InkJet/Laserjet, Dot Matrix dan juga Mini POS (ukuran 80mm dan 58mm). Berikut langkah-langkah untuk pengaturan aplikasi kasir :
 
 1. Klik menu Pengaturan, kemudian pilih sub menu Pengaturan Aplikasi
 

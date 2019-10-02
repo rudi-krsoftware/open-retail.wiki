@@ -13,4 +13,8 @@ OpenRetail mendukung banyak jenis printer seperti InkJet/Laserjet, Dot Matrix da
 
    [[images/input-data-pengaturan-aplikasi-03.png]]
 
+1. Anda juga bisa mengatur informasi yang berhubungan dengan header dan footer nota/struk penjualan dengan memilih tab `Nota Penjualan`.
+
+   [[images/input-data-pengaturan-aplikasi-04.png]]
+
 Untuk menyimpan perubahan pengaturan aplikasi klik tombol Simpan (F11).

@@ -1,4 +1,4 @@
-Sebelum melakukan instalasi OpenRetail Mobile Service, pastikan Anda sudah mendownload file instalasinya. Untuk mendapatkan file instalasinya bisa Anda download di[sini](https://github.com/rudi-krsoftware/open-retail/releases/latest).
+Sebelum melakukan instalasi OpenRetail Mobile Service, pastikan Anda sudah mendownload file instalasinya. Untuk mendapatkan file instalasinya bisa Anda download di[sini](https://github.com/openretailer/openretailer-mobile-service/releases/download/v1.0.0/OpenRetailerMobileServices-v1.0.0-Setup.exe).
 
 > Disarankan untuk menginstall OpenRetail Mobile Service di pc/mesin yang sama dengan pc/mesin database.
 

@@ -19,7 +19,7 @@ Sebelum menjalankan OpenRetail Mobile, pastikan Anda sudah [menginstall](Instala
 
 Setelah Anda berhasil menjalankan aplikasi OpenRetail Mobile, langkah berikutnya adalah menambahkan data server yang ingin diakses. Caranya adalah dengan menekan tombol *Tambah Server*.
 
-[[images/menjalankan-mobile-app-01.jpeg]]
+[[images/menjalankan-mobile-app-01.png]]
 
 Setelah itu akan tampil halaman input data server
 
@@ -35,11 +35,11 @@ Untuk melakukan login, pilih data server yang sudah Anda tambahkan
 
 Kemudian isi *user name* dan *password* yang biasa Anda gunakan untuk login ke aplikasi [OpenRetail Desktop](Menjalankan-OpenRetail-Server).
 
-[[images/menjalankan-mobile-app-04.jpeg]]
+[[images/menjalankan-mobile-app-04.png]]
 
 Setelah login berhasil akan tampil menu aplikasi/dashboard yang terdiri dari beberapa tab seperti tab *Data Referensi*, *Transaksi*, dan *Laporan*. Untuk saat ini layanan yang bisa diakses hanya *Data Referensi* dan *Laporan*.
 
-[[images/menjalankan-mobile-app-05.jpeg]]
+[[images/menjalankan-mobile-app-05.png]]
 
 ## Fitur Aplikasi
 

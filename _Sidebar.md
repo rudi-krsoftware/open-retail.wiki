@@ -21,6 +21,8 @@ Panduan OpenRetail
 * Arsitektur OpenRetail
 * [Instalasi OpenRetail Cashier](Instalasi-OpenRetail-Cashier)
 * [Instalasi OpenRetail Server](Instalasi-OpenRetail-Server)
+* [Instalasi OpenRetail Mobile Service](Instalasi-OpenRetail-Mobile-Service)
+* [Instalasi OpenRetail Mobile (Android)](Menjalankan-OpenRetail-Mobile)
 * [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)
 * [Instalasi Tool Backup dan Restore Database OpenRetail](Instalasi-Tool-Backup-dan-Restore-Database-OpenRetail)
 * [Mengatur Resolusi Layar Monitor](Mengatur-Resolusi-Layar-Monitor)

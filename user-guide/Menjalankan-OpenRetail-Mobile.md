@@ -11,14 +11,6 @@ Agar aplikasi OpenRetail Mobile ini bisa digunakan, ada beberapa aplikasi yang h
 
 Semua aplikasi di atas bisa Anda download di https://openretailer.net/
 
-## Instalasi
-
-Aplikasi ini bisa Anda install secara langsung dengan mengakses link berikut menggunakan smart phone Anda.
-
-https://play.google.com/store/apps/details?id=net.coding4ever.openretailmobile
-
-[[images/menjalankan-mobile-app-07.png]] 
-
 ## Menjalankan OpenRetail Mobile
 
 Sebelum menjalankan OpenRetail Mobile, pastikan Anda sudah [menginstall](Instalasi-OpenRetail-Mobile-Service) aplikasi [OpenRetail Mobile Service](Instalasi-OpenRetail-Mobile-Service) dan [menjalankannya](Menjalankan-OpenRetail-Mobile-Service).

@@ -36,6 +36,10 @@ Panduan OpenRetail
 * [Pengaturan](Input-Data-Pengaturan-Cashier)
     * [Pengaturan Aplikasi](Input-Data-Pengaturan-Aplikasi)
 
+### Panduan Penggunaan OpenRetail Mobile
+* [Menjalankan OpenRetail Mobile Service](Menjalankan-OpenRetail-Mobile-Service)
+* [Menjalankan OpenRetail Mobile (Android)](Menjalankan-OpenRetail-Mobile)
+
 ### Panduan Penggunaan OpenRetail Server
 * [Screenshot](Screenshot-OpenRetail-Server)
     * [Login dan Form Utama](Screenshot-Login-dan-Form-Utama-OpenRetail-Server)

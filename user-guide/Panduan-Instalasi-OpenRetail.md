@@ -18,7 +18,7 @@ Berisi petunjuk untuk melakukan instalasi aplikasi OpenRetail versi Server. Apli
 
 Berisi petunjuk untuk melakukan instalasi aplikasi service agar aplikasi OpenRetail versi Mobile (Android) bisa berjalan.
 
-## [Instalasi OpenRetail Mobile (Android)](Menjalankan-OpenRetail-Mobile)
+## [Instalasi OpenRetail Mobile (Android)](Instalasi-OpenRetail-Mobile)
 
 Berisi petunjuk untuk melakukan instalasi dan penggunaan aplikasi OpenRetail versi Mobile (Android). Untuk saat ini, aplikasi OpenRetail versi Mobile (Android) hanya bisa mengakses beberapa layanan seperti data master/referensi dan laporan. Jadi aplikasi ini memang dibuat khusus untuk owner agar lebih mudah melakukan monitoring transaksi harian baik transaksi pembelian atau penjualan.
 

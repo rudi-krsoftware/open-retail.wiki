@@ -14,6 +14,14 @@ Berisi petunjuk untuk melakukan instalasi aplikasi OpenRetail versi Kasir. Aplik
 
 Berisi petunjuk untuk melakukan instalasi aplikasi OpenRetail versi Server. Aplikasi ini digunakan untuk keperluan Adminstrasi data toko, biasanya ditempatkan di bagian back end.
 
+## [Instalasi OpenRetail Mobile Service](Instalasi-OpenRetail-Mobile-Service)
+
+Berisi petunjuk untuk melakukan instalasi aplikasi service agar aplikasi OpenRetail versi Mobile (Android) bisa berjalan.
+
+## [Instalasi OpenRetail Mobile (Android)](Menjalankan-OpenRetail-Mobile)
+
+Berisi petunjuk untuk melakukan instalasi dan penggunaan aplikasi OpenRetail versi Mobile (Android). Untuk saat ini, aplikasi OpenRetail versi Mobile (Android) hanya bisa mengakses beberapa layanan seperti data master/referensi dan laporan. Jadi aplikasi ini memang dibuat khusus untuk owner agar lebih mudah melakukan monitoring transaksi harian baik transaksi pembelian atau penjualan.
+
 ## [Instalasi Database OpenRetail](Instalasi-Database-OpenRetail)
 
 Berisi petunjuk untuk melakukan instalasi database OpenRetail. Database digunakan sebagai tempat untuk penyimpanan data.
